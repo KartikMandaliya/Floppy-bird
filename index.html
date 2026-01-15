@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Floppy Bird 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>💖 Krina's Floppy Flower 💖</h1>
+
+
+<div id="gameContainer">
+  <canvas id="game" width="320" height="480"></canvas>
+
+  <!-- AUDIO -->
+  <audio id="startSound" src="start.mp3"></audio>
+  <audio id="loseSound" src="lose.mp3"></audio>
+
+  <!-- WIN SCREEN -->
+  <div id="winScreen">
+    <video id="winVideo" loop>
+      <source src="win.mp4" type="video/mp4">
+    </video>
+    <div id="winText">Yayy! You won! 🥳</div>
+    <div id="winRestart">
+      <button onclick="restartGame()">Play again 🐤💖</button>
+    </div>
+  </div>
+
+  <!-- RESTART SCREEN -->
+  <div id="restartScreen">
+    <h2 id="endTitle">😵 Oops…</h2>
+    <p id="restartText"></p>
+    <button onclick="restartGame()">Play again 💖</button>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(#ffd6e8, #fff);
+}
+
+#gameContainer {
+  position: relative;
+  display: inline-block;
+}
+
+canvas {
+  background: #87ceeb;
+  border-radius: 12px;
+}
+
+#restartScreen {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 320px;
+  height: 480px;
+  background: rgba(255, 214, 232, 0.95);
+  border-radius: 12px;
+  padding-top: 120px;
+}
+
+#restartScreen h2 {
+  font-size: 28px;
+}
+
+#restartScreen p {
+  font-size: 18px;
+  margin: 15px;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 18px;
+  background: #ff80aa;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff4d88;
+}
+
+/* WIN SCREEN */
+#winScreen {
+  position: relative;
+  width: 320px;
+  height: 480px;
+  border-radius: 12px;
+  overflow: hidden;
+  display: none;
+}
+
+/* WIN VIDEO */
+#winVideo {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  display: block;
+  opacity: 0;
+  transition: opacity 1.2s ease-in-out;
+}
+
+/* WIN TEXT */
+#winText {
+  position: absolute;
+  top: 40%;
+  width: 100%;
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 2px 2px 6px #000;
+  white-space: nowrap;
+  animation: bounce 1.5s infinite alternate;
+  opacity: 0;
+  transition: opacity 1s ease-in;
+}
+
+/* WIN RESTART BUTTON */
+#winRestart {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 1s ease-in;
+}
+
+#winRestart button {
+  padding: 12px 20px;
+  font-size: 18px;
+  background: #ff80aa;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+#winRestart button:hover {
+  background: #ff4d88;
+}
+
+/* BOUNCE ANIMATION */
+@keyframes bounce {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
