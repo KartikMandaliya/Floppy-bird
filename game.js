@@ -20,7 +20,7 @@ let gameWon;
 let startSoundPlayed;
 
 // CONSTANTS
-const gravity = 0.5;
+const gravity = 0.3;
 const jumpStrength = -5;
 const pipeGap = 130;
 const pipeSpeed = 2;
@@ -176,4 +176,5 @@ function update() {
 resetGame();
 setInterval(createPipe, 1500);
 update();
+
 
