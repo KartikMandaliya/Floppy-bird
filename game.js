@@ -176,3 +176,4 @@ function update() {
 resetGame();
 setInterval(createPipe, 1500);
 update();
+
